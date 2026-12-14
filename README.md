@@ -1,2 +1,2 @@
-index.html# langue
+# langue
 plataforma de aprendizagem de idiomas.
